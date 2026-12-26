@@ -1,0 +1,1 @@
+The 9:41 detail is funny because alarm clocks always seem to be set to this exact time as the archetypal "lazy morning" or "overslept" time, making it a universally recognizable joke about waking up late.

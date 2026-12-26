@@ -1,0 +1,1 @@
+The tone is: gently persistent, warmly urgent, like a thoughtful friend reminding you it's time to wake up rather than a jarring intruder.
